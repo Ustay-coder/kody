@@ -18,3 +18,10 @@ Kody is your agents' cloud. Open only the pointers for your task.
 - Ship: [skills](./.agents/skills/),
   [dependency PRs](./docs/contributing/dependency-overrides.md#dependency-bump-prs),
   [CI-only production deploys](./docs/contributing/rollback.md#ci-only-production-deploys)
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in `.mergegrade/ai-rules.md` when you write or change TypeScript or JavaScript in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
